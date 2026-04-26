@@ -1,0 +1,18 @@
+# CineMatch — Python 3.12
+# Install: pip install -r requirements.txt
+
+# ── Core data ──────────────────────────────────────────────────────
+numpy>=1.26,<2.0
+pandas>=2.2,<3.0
+
+# ── NLP ────────────────────────────────────────────────────────────
+nltk>=3.8,<4.0
+scikit-learn>=1.4,<2.0
+
+# ── App ────────────────────────────────────────────────────────────
+streamlit>=1.35,<2.0
+requests>=2.31,<3.0
+
+# ── Dev / test (not needed on Streamlit Cloud) ─────────────────────
+# pytest>=8.0
+# jupyter>=1.0
